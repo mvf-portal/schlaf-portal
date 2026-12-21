@@ -1,1 +1,115 @@
-[]
+[
+ {
+  "pmid": "43203478",
+  "journal": "JAMA Netw Open",
+  "year": "2026",
+  "author": "Yu DJ et al.",
+  "pubdate": "01.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1001/jamanetworkopen.2026.49482",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": [],
+  "transfer": "Hongkong, vergleichbares primärärztliches System; Phytotherapie-Verfügbarkeit in Deutschland unterschiedlich.",
+  "title": "Chinesische Phytotherapie senkte Insomnie um 1,30 Punkte, Depression um 1,08 Punkte",
+  "sum": "Gestaffelte Cluster-randomisierte Studie mit 788 Erwachsenen (Alter 45,1±13,3 Jahre) in Hongkong zur Effektivität einer dreistufigen chinesischen Phytotherapie-Intervention (symptomorientiert, Syndromenifferenzierung, personalisiert plus Psychotherapie) versus Warteliste für leichte bis mittelschwere Insomnie, Depression und Angststörung in der Hausarztpraxis.",
+  "result": "Intervention reduzierte Insomnia Severity Index (ISI) um -1,30 (95%-KI -1,60 bis -1,00, p<0,001), PHQ-9 (Depression) um -1,08 (95%-KI -1,32 bis -0,83, p<0,001), GAD-7 (Angst) um -0,89 (95%-KI -1,13 bis -0,65, p<0,001). Keine schwerwiegenden Nebenwirkungen. Adhärenzrate 86,3% (SD 17,9%).",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43201006",
+  "journal": "Front Neurol",
+  "year": "2026",
+  "author": "Wang K et al.",
+  "pubdate": "02.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.3389/fneur.2026.1877460",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "errata": [],
+  "transfer": "Internationale Studien, aber keine deutsche Primärforschung; übertragbar auf deutsches Versorgungssystem für ältere Patienten.",
+  "title": "Insomnie erhöhte Risiko für kognitive Beeinträchtigung bei Kleingefäßerkrankung um 114 Prozent",
+  "sum": "Systematische Übersicht und Metaanalyse von 17 Beobachtungsstudien mit 13.157 Teilnehmern, um die Assoziation zwischen Insomnie und kognitiver Beeinträchtigung bei Patienten mit zerebraler Kleingefäßerkrankung zu quantifizieren.",
+  "result": "Gepoolte OR für kognitive Beeinträchtigung bei Insomnie: 2,14 (95%-KI 1,68–2,73, p<0,001). Stärkste Assoziation bei Hyperintensität der weißen Substanz (OR 2,23), für exekutive Funktion (OR 2,52) und Verarbeitungsgeschwindigkeit (OR 2,31). Längsstudien zeigten konsistente Ergebnisse (OR 2,08). Keine signifikante Publikationsbias.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43152701",
+  "journal": "Dent Med Probl",
+  "year": "2026",
+  "author": "Sharaf K et al.",
+  "pubdate": "Nov. 2026",
+  "added": "08.12.2026",
+  "doi": "10.17219/dmp/215828",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Daten, vergleichbare Hilfsmittelversorgung über Krankenkassen-Verträge.",
+  "title": "Telefonische Nachsorge erreichte 71 % der PAP-Nutzer nach einem Jahr",
+  "sum": "Retrospektive-prospektive Kohortenstudie an 441 Patienten (346 Männer, 95 Frauen) mit moderater bis schwerer OSA, die zwischen 2019–2021 Beatmungstherapie oder Zahnschiene empfohlen erhielten, mittels strukturierter Telefonanrufe zu Adhärenz, Nebenwirkungen und kardiovaskulären Ereignissen nachverfolgt wurden.",
+  "result": "Bei Telefonkontakt nutzten 71,4 % der PAP-Patienten die Therapie noch, 69,0 % der MAD-Patienten. 42 % erhielten keine Therapie trotz Mikroschlafepisoden beim Fahren (24,1%), Schlaganfall (7,6%), Herzinfarkt (5,1%) oder Arrhythmie (9,0%). 96,4 % bewerteten den Rückruf positiv (Median Likert-Skala 1). Von nicht-behandelten Patienten, die anschließend zur in-person Konsultation gingen, nutzten 32 % OSA-Therapie beim zweiten Rückruf.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43100740",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Lisowicz K et al.",
+  "pubdate": "12.11.2026",
+  "added": "27.11.2026",
+  "doi": "10.3389/fpubh.2026.1984035",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Polen, aber strukturelle Ähnlichkeiten in der Pflegerin-Besetzung und Schichtmodellen.",
+  "title": "Höhere Jobbelastung bei Pflegefachpersonen mit mehr Schlafstörungen und Tagesschläfrigkeit",
+  "sum": "Die Studie untersuchte Assoziationen zwischen psychosozialen Arbeitsbedingungen und Schweregrad von Insomnie und Tagesschläfrigkeit bei 366 polnischen Pflegefachpersonen mittels standardisierter Skalen (AIS, ESS).",
+  "result": "Höhere Jobbelastung korrelierte mit Tagesschläfrigkeit und Insomnie. Bessere Jobkontrolle, höhere sozialer Support und besseres Wohlbefinden waren mit weniger schweren Schlafstörungen assoziiert. Eine formale Vergleichbarkeit zwischen Gruppen untersch iedlicher Berufserfahrung wurde nicht durchgeführt.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43077980",
+  "journal": "Sleep Med",
+  "year": "2026",
+  "author": "Ishiwata S et al.",
+  "pubdate": "18.11.2026",
+  "added": "24.11.2026",
+  "doi": "10.1016/j.sleep.2026.109376",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study",
+   "Randomized Controlled Trial"
+  ],
+  "errata": [],
+  "transfer": "Multizentrische internationale Studie (Kanada, USA, Europa), physiologische Mechanismen hochgradig übertragbar.",
+  "title": "Längere Atemzügel und tiefere Apnoen nachts bei Herzinsuffizienz, Sauerstoff blieb stabil",
+  "sum": "Die ADVENT-HF-Studie analysierte 198 Patienten mit Herzinsuffizienz und zentraler Schlafapnoe, um Overnight-Veränderungen der Cheyne-Stokes-Atmung (Zyklenlänge, Apnoe-Länge, Zirkulations zeit) zu charakterisieren und deren Auswirkungen auf Sauerstoffsättigung zu untersuchen.",
+  "result": "Zyklenlänge stieg von 54,4±15,7 auf 59,1±16,6 s, Apnoe-Länge von 24,5±6,9 auf 27,5±8,8 s, Zirkulations zeit von 28,9±10,6 auf 30,9±10,5 s (p<0,001 für alle). Mindest- und mittlere SaO₂ änderten sich nicht signifikant (p>0,05). Hyperpnea-Atemzüge nahmen nachts zu (9,2±3,8 vs. 9,8±3,7, p<0,001).",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43050188",
+  "journal": "JAMA Netw Open",
+  "year": "2026",
+  "author": "Vidil S et al.",
+  "pubdate": "02.11.2026",
+  "added": "18.11.2026",
+  "doi": "10.1001/jamanetworkopen.2026.44843",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Großbritannien, Kohortendaten vergleichbar mit europäischen Langzeitstudien.",
+  "title": "Schlechte Schlaf-Wach-Muster erhöhten Demenzrisiko um 94 Prozent",
+  "sum": "Die prospektive Whitehall-II-Kohortenstudie analysierte Beschleunigungsmesser-Daten von 3973 älteren Erwachsenen (Median 68,4 Jahre) und assoziierte schlecht strukturierte Schlaf-Wach-Muster (niedrig, fragmentiert, unstabil, schlechter Schlaf) mit Demenzinzidenz über 12,3 Jahre Nachverfolgung.",
+  "result": "Verglichen mit robustem Rest-Aktivitäts-Rhythmus plus leichter Aktivität plus gutem Schlaf (Profil 3) hatten Patienten mit schlechtem Rhythmus, niedriger Aktivität und schlechtem Schlaf (Profil 7) ein 1,94-fach erhöhtes Demenzrisiko (95%-KI 1,32–2,84), jene mit hohem Niveau, niedriger Amplitude und unruhigem Schlaf (Profil 8) ein 1,96-fach erhöhtes Risiko (95%-KI 1,27–3,03). Kognitiver Decline über 10 Jahre war bei Profil 7 und 9 signifikant stärker.",
+  "aufgenommen": "2026-12-21"
+ }
+]

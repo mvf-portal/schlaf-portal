@@ -1,0 +1,34 @@
+{
+ "hub": "Knowledge-Hub Schlafmedizin",
+ "domain": "schlaf.m-vf.de",
+ "datum": "2026-12-21",
+ "stand": "terminiert",
+ "titel": "MVF Schlaf-Newsletter 21.12.2026",
+ "betreff": "Neueste Studien - Schlafmedizin – 21. Dezember 2026",
+ "anzahl": 6,
+ "pmids": [
+  "43203478",
+  "43201006",
+  "43152701",
+  "43100740",
+  "43077980",
+  "43050188"
+ ],
+ "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100745",
+ "termin_utc": "2026-12-22T09:00:00+00:00",
+ "empfaenger": 1,
+ "listengroesse": 5846,
+ "beanstandungen": [],
+ "aussortiert": [],
+ "pool": {
+  "geholt": 55,
+  "bekannt": 0,
+  "pool": 55,
+  "gewaehlt": 6,
+  "neu": 6
+ },
+ "rubriken": {
+  "news": "2647fe18eee5aea0",
+  "zulassungen": "ab121c821d775db1"
+ }
+}
