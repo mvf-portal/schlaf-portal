@@ -1,5 +1,115 @@
 [
  {
+  "pmid": "43235285",
+  "journal": "BMC Geriatr",
+  "year": "2026",
+  "author": "Şahin Kamişli Gİ et al.",
+  "pubdate": "16.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12877-026-08754-3",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Türkei, aber Hörverlust und Tinnitus sind universelle, altersunabhängige Phänomene",
+  "title": "Tinnitus-Schweregrad verschlechtert Schlaf und Kognition unabhängig von Hörverlust",
+  "sum": "144 ältere Erwachsene mit altersbedingtem Hörverlust wurden nach Tinnitus-Schweregrad (Tinnitus Handicap Inventory) stratifiziert und auf kognitive Funktion (Montreal Cognitive Assessment), Depression (Beck Depression Inventory) und Schlafqualität (Pittsburgh Sleep Quality Index) untersucht.",
+  "result": "Nach Adjustierung für Alter, Hörschwelle und Bildung blieb Tinnitus-Schweregrad unabhängig mit Depression assoziiert (F = 139,71; η² = 0,501; p < 0,001), Schlafqualität (F = 15,79; η² = 0,103; p < 0,001) und kognitiver Funktion (F = 4,11; η² = 0,029; p = 0,045). Depression zeigte die stärkste Assoziation.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43192055",
+  "journal": "JMIR Form Res",
+  "year": "2026",
+  "author": "Treneman-Evans G et al.",
+  "pubdate": "15.12.2026",
+  "added": "15.12.2026",
+  "doi": "10.2196/99954",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Großbritannien, schulgestützte digitale Versorgung, auch für deutsches Schulsystem anwendbar",
+  "title": "Mobile Schlafintervention für Jugendliche: 27 % erreichen Remission der Insomnie",
+  "sum": "1.048 englische Schüler (14–18 Jahre) erhielten gestaffelte digitale Schlafintervention; 656 (62,6 %) vervollständigten 6-Wochen-Follow-up mit Messung der Insomnie (Insomnia Severity Index) und psychischer Symptome (Revised Children's Anxiety and Depression Scale).",
+  "result": "Bei Teilnehmern mit Baseline-Insomnie (n = 461) erreichten 26,9 % (124/461) Remission. Gesamte Kohorte zeigte Verbesserungen in Insomnie (Cohen d = 0,29), Angst und Depression (d = 0,11–0,19). Höhere Dropout-Rate bei männlichen Teilnehmern, niedrigere in depravierten Bereichen.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43167484",
+  "journal": "J Clin Sleep Med",
+  "year": "2026",
+  "author": "Vallières A et al.",
+  "pubdate": "10.12.2026",
+  "added": "10.12.2026",
+  "doi": "10.1007/s44470-026-00249-7",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Norwegische Versicherungsversorgung, vergleichbar mit deutschem System",
+  "title": "Kognitive Erregung und schlafbezogene Überzeugungen bei Schichtarbeitern: unabhängig vom Schichttyp",
+  "sum": "661 norwegische Krankenpflegerinnen und Pfleger (87,6 % Frauen) wurden befragt, ob kognitiv-emotionale Faktoren (Pre-Sleep Arousal Scale, Dysfunctional Beliefs and Attitudes about Sleep Scale) mit wahrscheinlichem Schichtarbeiterschlafstörung-Syndrom assoziiert waren.",
+  "result": "Arbeiter mit wahrscheinlichem Schichtarbeiterschlafstörung-Syndrom zeigten höhere kognitive Erregung und dysfunktionale Schlafüberzeugungen (d = 0,73–1,02). Nachtarbeit, kognitive Erregung und schlafbezogene Erwartungshaltung erklärten zusammen 36 % der Varianz und waren unabhängig vom Schichttyp signifikant.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43041347",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Gallego-Pardos Á et al.",
+  "pubdate": "02.11.2026",
+  "added": "17.11.2026",
+  "doi": "10.3389/fpubh.2026.1988055",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Spanien, mediterranes Schulsystem, aber generalisierbar für deutsches Gymnasium",
+  "title": "Insomnie und Bewegungsmangel reduzieren Lebenszufriedenheit bei spanischen Schülern",
+  "sum": "462 spanische Oberschüler aus sechs Schulen wurden zu Insomnie-Symptomen (Insomnia Severity Index), Aktivität und Wohlbefinden mittels Hierarchischer Regressionsmodelle analysiert.",
+  "result": "Mittlerer Insomnia Severity Index: 9,08 (SD 4,58); 59,1 % zeigten subklinische bis schwere Insomnie-Symptome. Insomnie war negativ mit Lebenszufriedenheit und psychologischem Wohlbefinden assoziiert; körperliche Aktivität war positiv assoziiert. Insomnie-Symptome zeigten stärkere Effekte als Aktivität in beiden Modellen.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43035083",
+  "journal": "Sleep Med",
+  "year": "2026",
+  "author": "Roux M et al.",
+  "pubdate": "12.11.2026",
+  "added": "15.11.2026",
+  "doi": "10.1016/j.sleep.2026.109353",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Frankreich, vergleichbare Strukturversorgung in Neurovascular Units",
+  "title": "Nächtliche Hypoxämieparameter vorhersagen Sterblichkeit nach ischämischem Schlaganfall",
+  "sum": "1113 Patienten nach ischämischem Schlaganfall wurden mittels Holter-Pulsoxymetrie überwacht; Assoziation mit 7-Jahres-Sterblichkeit wurde untersucht (n = 288 Todesfälle).",
+  "result": "Mittlere nächtliche SpO₂ < 90 % war mit erhöhter Sterblichkeit assoziiert (HR 1,46; 95 % CI 1,04–2,04). Oxygen Desaturation Index ≥ 15/h (HR 1,58; 95 % CI 1,24–2,00) und Zeit mit SpO₂ < 90 % ≥ 10 % (HR 1,34; 95 % CI 1,05–1,72) waren unabhängig signifikant. Diese Parameter sind im Schlaganfallzentrum leicht verfügbar.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43033747",
+  "journal": "Sleep Med",
+  "year": "2026",
+  "author": "Pengpid S et al.",
+  "pubdate": "13.11.2026",
+  "added": "14.11.2026",
+  "doi": "10.1016/j.sleep.2026.109365",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Südafrika mit unterschiedlicher Ressourcenlage, aber universelle Schlafgesundheit-Botschaft",
+  "title": "Kurze und lange Schlafdauer mit vielfachen Gesundheitsrisiken im Alter verbunden",
+  "sum": "10.483 südafrikanische Erwachsene ≥ 40 Jahre (HAALSI-Kohort, 2015–2022) wurden zu Schlafdauer befragt und auf Sterblichkeit und 13 weitere Morbidität-Outcomes verfolgt (7-Jahres-Follow-up).",
+  "result": "Kurze Schlafdauer war mit Mortalität (signifikant), Hypertonie, depressiven Symptomen und kardiovaskulären Erkrankungen assoziiert. Lange Schlafdauer korrelierte mit funktionalen Einschränkungen, depressiven Symptomen, Einsamkeit, PTBS-Symptomen, kognitiven Beeinträchtigungen, Dynapenie, abdominaler Adipositas und Adipositas (n = 847 Ereignisse im primären Outcome).",
+  "aufgenommen": "2026-12-25"
+ },
+ {
   "pmid": "43203478",
   "journal": "JAMA Netw Open",
   "year": "2026",
