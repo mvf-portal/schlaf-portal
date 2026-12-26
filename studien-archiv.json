@@ -1,5 +1,115 @@
 [
  {
+  "pmid": "43235117",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Tsumuraya K et al.",
+  "pubdate": "17.09.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12889-026-29484-6",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Japan - zeigt universelles Versorgungsproblem: fehlende Konversion von Screening in Versorgung auch jenseits Deutschlands",
+  "title": "Symptomatische Patienten mit OSA suchen Hilfe nicht auf - trotz hohem Risiko und Screening-Funktion",
+  "sum": "Longitudinale Analyse von 16.279 männlichen Bauarbeitern über ein Jahr zur Vorhersage der Inanspruchnahme von OSA-bezogenen Leistungen (Polysomnografie, Heimschlaf-Test, Pulsoxymetrie) basierend auf Screening-Ergebnissen und Symptomen.",
+  "result": "OSA-Konsultationen waren assoziiert mit Vorhandensein von Komorbiditäten und Schnarchen/beobachteten Apnoen, aber negativ mit Arbeitstagen. Weder Veränderungen in Symptomen/Komorbiditäten noch hohes OSA-Risiko allein führten zu Hilfe-Suchen. Screening-positive Patienten suchten nicht vermehrt Hilfe auf.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43167499",
+  "journal": "J Patient Rep Outcomes",
+  "year": "2026",
+  "author": "Trigg A et al.",
+  "pubdate": "19.09.2026",
+  "added": "10.12.2026",
+  "doi": "10.1186/s41687-026-01210-1",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Clinical Trial, Phase II"
+  ],
+  "errata": [],
+  "transfer": "UK/international - validierte Instrumente für Versorgungsforschung und klinische Studien verwendbar",
+  "title": "PROMIS Sleep Disturbance-Skala und Insomnia Severity Index messen menopausale Schlafstörungen zuverlässig",
+  "sum": "Psychometrische Validierungsstudie mit 110 Frauen aus einer randomisierten, Plazebo-kontrollierten Phase-2-Studie zu elinzanetant bei menopausalen Schlafstörungen.",
+  "result": "PROMIS SD SF 8b T-Score: exzellente Test-Retest-Reliabilität (ICC=0,91), akzeptable interne Konsistenz (Cronbachs alpha 0,91–0,94). ISI: gute Reproduzierbarkeit (ICC=0,82), akzeptable interne Konsistenz (Cronbachs alpha 0,86–0,88). Beide Instrumente zeigten Eindimensionalität, erfüllten Konvergenz-/Divergenzkriterien und detektierten klinische Veränderungen. Minimale erkennbare Veränderung: 3,89 (PROMIS) und 3,99 (ISI).",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43162636",
+  "journal": "Front Neurol",
+  "year": "2026",
+  "author": "Hou Y et al.",
+  "pubdate": "25.11.2026",
+  "added": "10.12.2026",
+  "doi": "10.3389/fneur.2026.1965609",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China - große Fallzahl, Phänotypisierung relevant für deutsche Versorgung",
+  "title": "Rastlose-Beine-Syndrom mit Schlafapnoe zeigt Mischphänotyp mit überwiegend Hypopnoen",
+  "sum": "Vergleichende Analyse von 888 Patienten mit kombiniertem RLS und OSA (Co-ROSA), 325 mit RLS allein und 2.963 mit OSA allein mittels Polysomnografie und Propensity-Score-Matching.",
+  "result": "Co-ROSA-Patienten zeigten klinisch einen Hybridphänotyp (93% Beinbeschwerden, 49% Einschlafstörungen, 33% Schnarchen, 7% beobachtete Apnoen). Polysomnografisch: höherer Hypopnoe-Index, niedrigerer Apnoe-Index und niedrigere Apnoe-Fraktion als OSA allein (alle p<0,001). BMI-AHI-Beziehung war bei hohem BMI in Co-ROSA abgeschwächt.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43140114",
+  "journal": "BMC Med Educ",
+  "year": "2026",
+  "author": "Petit M et al.",
+  "pubdate": "16.09.2026",
+  "added": "04.12.2026",
+  "doi": "10.1186/s12909-026-10413-5",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Frankreich, vergleichbares Ausbildungssystem - Befunde zu Lernumgebung und Unterstützung hochgradig relevant",
+  "title": "Schlechte Work-Life-Balance bei Physiotherapie-Studierenden erhöht Insomnie-Risiko um das 2,7-Fache",
+  "sum": "Bundesweite Querschnittsstudie mit 1.711 französischen Physiotherapie-Studierenden (Jahre 2–5) zur Häufigkeit und Prädiktoren von depressiven Symptomen, Angststörungen und Insomnie.",
+  "result": "Klinisch signifikante Symptome: Depression 46,8%, Angst 35,1%, Insomnie 18,1%. Stärkster und konsistentester Prädiktor: ungünstige Balance zwischen Privatleben und Ausbildung (adjustiertes OR für Insomnie 2,70, 95% CI 1,95–3,72). Mangelnde Unterstützung durch Lehrende und Peers sowie hohe wahrgenommene Arbeitsbelastung waren ebenfalls assoziiert.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43106633",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Tu Z et al.",
+  "pubdate": "27.10.2026",
+  "added": "28.11.2026",
+  "doi": "10.1186/s12889-026-30082-9",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "UK Biobank und China - internationale Bestätigung, Ergebnisse zur genetischen Veranlagung weniger direkt übertragbar",
+  "title": "Schlechte Schlafqualität erhöht Schlaganfallrisiko - besonders bei genetischer Veranlagung",
+  "sum": "Prospektive Analyse von zwei bevölkerungsbasierten Kohorten (China Health and Retirement Longitudinal Study mit 11.574 Teilnehmern, UK Biobank mit 485.014 Teilnehmern) zur Assoziation von Schlafmustern und Schlaganfallrisiko.",
+  "result": "In der CHARLS-Kohorte war rastloser Schlaf mit erhöhtem Schlaganfallrisiko assoziiert (HR 1,22, 95% CI 1,00–1,48); in der UK Biobank zeigten moderate und schlechte Schlafmuster (im Vergleich zu gesund) HRs von 1,10 (1,05–1,14) bzw. 1,29 (1,16–1,44) für ischämischen Schlaganfall. Bei hohem genetischen Risiko plus schlechtem Schlaf war das Schlaganfallrisiko 2,09-fach erhöht.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43033285",
+  "journal": "Sleep Breath",
+  "year": "2026",
+  "author": "Yu JL et al.",
+  "pubdate": "14.11.2026",
+  "added": "14.11.2026",
+  "doi": "10.1007/s11325-026-03813-w",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, Prinzip übertragbar; geschlossene Regelungssysteme (closed-loop) könnten Therapieergebnis verbessern",
+  "title": "Zwerchfellnerv-Stimulation wirkt bei zentraler Schlafapnoe nur in bestimmten Atemphasen",
+  "sum": "Proof-of-Concept-Studie mit 7 Patienten zur Testung der Auswirkungen von Zwerchfellnerv-Stimulation (phrenic nerve stimulation, PNS) auf die Ventilation während kontrollierter Atemwegsöffnung durch Medikamenten-indoskopie (DISE).",
+  "result": "Expiratorische PNS erzeugte deutlich höhere Atemzugvolumina (120 mL, 95% CI [17, 223]) und Ventilation (14,2 L/min, 95% CI [5,12, 23,19]) als inspiratorische Stimulation (46 mL bzw. 7,4 L/min). Variabilität der Reaktion hing ab von Stärke der Zwerchfell-Erfassung bei exspiratorischer Stimulation, nicht bei inspiratorischer.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
   "pmid": "43235285",
   "journal": "BMC Geriatr",
   "year": "2026",
