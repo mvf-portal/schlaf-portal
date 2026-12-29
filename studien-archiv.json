@@ -1,5 +1,136 @@
 [
  {
+  "pmid": "43127337",
+  "journal": "BMC Gastroenterol",
+  "year": "2026",
+  "author": "Bark P et al.",
+  "pubdate": "03.12.2026",
+  "added": "02.12.2026",
+  "doi": "10.1186/s12876-026-05640-5",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland (Mainz/Lübeck), deutsches Universitätsklinik-System",
+  "title": "Schlafqualität und Lebensqualität bei Leberkrebs: Fatigue sinkt, Überleben bleibt unabhängig",
+  "sum": "Prospektive Kohortenstudie mit 29 HCC-Patienten (26 mit Fragebogendaten, 23 mit ≥2 Erhebungen) unter TACE-Therapie; Messung mit Pittsburgh Sleep Quality Index und Chronic Liver Disease Questionnaire zu Baseline, bei zweiter TACE und am Ende.",
+  "result": "Median baseline PSQI 6,5 (IQR 3,5–9,0); 61,5 % hatten schlechte Schlafqualität (PSQI > 5). CLDQ-Gesamtscore änderte sich zwischen Baseline und Ende nicht signifikant (p = 0,176), aber lineares gemischtes Modell zeigte leichten Rückgang (p = 0,015). Fatigue-Subskala nominell signifikant (p = 0,007), nicht nach Mehrfach-Testkorrektur (p = 0,057). CLDQ korrelierte mit Leberfunktion (Child-Pugh: ρ = –0,668, p < 0,001), PSQI nicht. Schlafqualität und Lebensqualität stark invers korreliert (ρ = –0,806, p < 0,001). Median OS 15,7 Monate. ALBI-Score war in multivariater Analyse unabhängig mit OS assoziiert (HR 10,52; 95%-KI 3,40–32,60; p < 0,001), PSQI nicht.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43095104",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Kanizsai PL et al.",
+  "pubdate": "06.11.2026",
+  "added": "26.11.2026",
+  "doi": "10.3389/fpubh.2026.2017111",
+  "pubtype": [
+   "Journal Article",
+   "Validation Study"
+  ],
+  "errata": [],
+  "transfer": "Ungarn, europäisches Gesundheitssystem, vergleichbare Schichtarbeit-Probleme",
+  "title": "Schlaghygiene und Schichtarbeit: Schlafqualität bei Pflegekräften und Ärzten verschlechtert sich messbar",
+  "sum": "Validierung der ungarischen Version des Sleep Hygiene Index an 470 Gesundheitsprofessionals (Pflegekräfte, Ärzte) mit Psychometrie, chronotypologischer Einordnung (Morgentyp–Abendtyp) und Analyse von Schlafqualität, Stress und Schichtarbeit.",
+  "result": "Cronbachs Alpha 0,727; Intraklassen-Korrelation 0,85 (exzellent). Chronotyp war stärkster unabhängiger Prädiktor (ηp² = 0,090, p < 0,001); Morgentypen zeigten bessere Schlafhygiene. Schichtarbeiter berichteten signifikant schlechtere Schlafhygiene (p < 0,001) und höhere Insomnie-Schweregrad (p = 0,016). Mediation: Morningness-Eveningness wirkte auf Insomnie via Schlafhygiene-Verhalten.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43091559",
+  "journal": "Medicina (Kaunas)",
+  "year": "2026",
+  "author": "Nota A et al.",
+  "pubdate": "06.11.2026",
+  "added": "26.11.2026",
+  "doi": "10.3390/medicina62112162",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Italien, mediterraner Raum, aber Symptom-Prävalenz international vergleichbar",
+  "title": "Schlafstörungen und Kiefergelenksprobleme treten gehäuft zusammen auf",
+  "sum": "Querschnittstudie mit 100 Patienten (diagnostizierte Schlafstörungen: 39w/61m, Alter 58,6±18,7 Jahre) zur Prävalenz von Temporomandibular Disorders (TMD) basierend auf validierten diagnostischen Kriterien (DC/TMD) mit Psychometrie und Oralverhaltens-Checkliste.",
+  "result": "TMD-Zeichen oder Symptome bei 38 % der Schlafstörungspatienten. Häufigste Symptome: TMJ und/oder Gesichtsschmerz (57,89 %), kopfschmerzartige Symptome (50 %), Gelenkgeräusche (68,42 %). Patienten mit Schlafstörung und mindestens einem TMD-Symptom zeigten signifikant höhere parafunktionelle Gewohnheiten und chronische Schmerzintensität (p < 0,05). Häufigste Schlafstörungen: Insomnie, obstruktive Schlafapnoe, Restless Legs Syndrome.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43036988",
+  "journal": "Orthod Fr",
+  "year": "2026",
+  "author": "Cohen-Levy J et al.",
+  "pubdate": "21.07.2026",
+  "added": "16.11.2026",
+  "doi": "10.1684/orthodfr.2026.228",
+  "pubtype": [
+   "English Abstract",
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Frankreich, vergleichbar deutsches Versorgungssystem mit Multidisziplinarität",
+  "title": "Zahnärztliche und logopädische Mitbehandlung der kindlichen Schlafapnoe: Praxiswirklichkeit in Frankreich",
+  "sum": "Online-Befragung von 135 französischen Fachleuten (Kieferorthopäden, Physiotherapeuten, Logopäden) zur Wahrnehmung und Praxis der orofazialen Myofunktionalen Therapie bei pädiatrischer Schlafapnoe.",
+  "result": "Am häufigsten wurden orofaziale Hypotonie (91 %) und linguale motorische Unreife (88 %) berichtet. Interprofessionelle Unterschiede in der Bewertung von Propriozeption, zerviko-cephaler Haltung, verkürzter Oberlippenrolle und relativer Makroglossie. Hauptbarrieren: begrenzte Spezialistenzugänge (100 %), mangelnde Schulung, unzureichende interdisziplinäre Zusammenarbeit, geringe Anerkennung des Ansatzes. Übergewicht wurde allgemein unterschätzt.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43002879",
+  "journal": "Clin Neurophysiol",
+  "year": "2026",
+  "author": "Ricci L et al.",
+  "pubdate": "26.10.2026",
+  "added": "09.11.2026",
+  "doi": "10.1016/j.clinph.2026.2112439",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Internationale Daten, aber Methode mit FDA-gelisteter Software übertragbar",
+  "title": "Automatisierte Analyse von Hirnaktivität im Schlaf lokalisiert Anfallsursprung bei therapieresistenter Epilepsie",
+  "sum": "Prospektive Studie mit automatisierter Detektion von Anfallspotenzialen mittels klinischer Software (Persyst P15a) über 48–72 Stunden intrakranialer EEG-Aufzeichnungen bei 27 Patienten (17 aus Datenbank, 10 pädiatrisch), um die Genauigkeit der Localisation des Anfallsursprungs über verschiedene Schlaf-Wach-Zustände zu bewerten.",
+  "result": "Anfallspotenziale waren in Anfallsursprung-Kanälen in allen Schlaf-Wach-Zuständen signifikant höher als in Nicht-Anfallsursprung-Kanälen (beide Kohorten, p < 0,05). N2-Schlaf zeigte höchsten AUROC zur Anfallslokalisierung (0,69 EPILEPSIAE; 0,77 Alberta). Unterschiede zwischen Zuständen waren nicht statistisch signifikant. Vorhandensein klinischer Anfälle während Aufzeichnung beeinflusste Performance nicht signifikant.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43001328",
+  "journal": "Alzheimers Dement",
+  "year": "2026",
+  "author": "Näsholm MS et al.",
+  "pubdate": "Nov. 2026",
+  "added": "09.11.2026",
+  "doi": "10.1002/alz.71977",
+  "pubtype": [
+   "Journal Article",
+   "Twin Study"
+  ],
+  "errata": [],
+  "transfer": "Schweden, europäisches Registersystem, genetische Mechanismen universell",
+  "title": "Genetische Veranlagung zu Tagesmüdigkeit erhöht Demenzrisiko unabhängig vom tatsächlichen Schlafverhalten",
+  "sum": "Prospektive Zwillingsstudie (Swedish Twin Registry 1998–2002, n = 13.087 bei Baseline, n = 16.164 genotypisiert) mit polygenen Scores für Schlafmerkmale und nationales Register-Follow-up auf Demenzdiagnose über 13–16 Jahre.",
+  "result": "Längere Schlafdauer assoziiert mit niedrigerem Demenzrisiko (HR 0,93; 95%-KI: 0,86–1,00; p = 0,04), in within-pair-Analyse abgeschwächt. Polygener Score für Tagesmüdigkeit unabhängig assoziiert mit erhöhtem Demenzrisiko (HR 1,12; 95%-KI: 1,01–1,23; p = 0,03) über 16 Jahre, persistent nach Adjustierung für phänotypische Tagesmüdigkeit (HR 1,17; 95%-KI: 1,03–1,33; p = 0,02). Keine Interaktion.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "42998972",
+  "journal": "Z Evid Fortbild Qual Gesundhwes",
+  "year": "2026",
+  "author": "Schlesiger PB et al.",
+  "pubdate": "07.11.2026",
+  "added": "07.11.2026",
+  "doi": "10.1016/j.zefq.2026.08.010",
+  "pubtype": [
+   "English Abstract",
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Daten, Implementierungsbarrieren gelten für deutsches System mit Kassenverträgen",
+  "title": "Telemedizinische Versorgung der Schlafapnoe: Barrieren und Erfolgsfaktoren in Deutschland",
+  "sum": "Qualitative Prozessevaluation der Implementierung eines telemedizingestützten Versorgungsmodells (Telemedical Board, Cloud-Plattform) für OSA-Patienten in Deutschland mit standardisierter Versorgung und innovativem Pfad (Heimtherapiestart mit telemedizinischem Follow-up).",
+  "result": "Hauptbarrieren lagen auf institutioneller und Makroebene: Personalmangel, zusätzliche Arbeitsbelastung und inadäquate Vergütung. Technische Infrastruktur, klare Verantwortungsketten und rechtssichere Rahmenbedingungen hatten unterstützende Wirkung. Patienten profitierten von Telemedizin; Akzeptanz war hoch. Entwicklungspotenziale für nachhaltige Integration in Routineversorgung identifiziert.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
   "pmid": "43242201",
   "journal": "Eur J Pain",
   "year": "2027",
