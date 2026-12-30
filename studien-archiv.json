@@ -1,5 +1,114 @@
 [
  {
+  "pmid": "43251944",
+  "journal": "Front Neurol",
+  "year": "2026",
+  "author": "Qi J et al.",
+  "pubdate": "19.11.2026",
+  "added": "29.12.2026",
+  "doi": "10.3389/fneur.2026.2004636",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, aber PSQI-basierte Prognose und Schlaf-Migräne-Verbindung international generalisierbar",
+  "title": "Schlechte Schlafqualität prognostiziert häufigere Migräne-Attacken über 12 Monate",
+  "sum": "Retrospektive Kohortenstudie mit 260 Patienten mit Vestibularis-Migräne (beobachtet 2023–2025); Pittsburgh Sleep Quality Index und Immuninflammationsindex wurden zu Studienbeginn erfasst, Attackenfrequenz über 12 Monate aus Krankenakten rekonstruiert.",
+  "result": "Schlechtere Schlafqualität war mit ≥48 Attacken/Jahr assoziiert (Odds Ratio 1,25 pro PSQI-Punkt, 95%-KI 1,09–1,42, p = 0,001) auch nach Anpassung für frühere Attackenlast. Das Modell erreichte bei temporaler Validierung eine AUC von 0,83 (0,74–0,90). Der Inflammationsindex trug minimal bei.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43227496",
+  "journal": "Sleep Med",
+  "year": "2026",
+  "author": "Tepel F et al.",
+  "pubdate": "19.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1016/j.sleep.2026.109451",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": [],
+  "transfer": "Deutschland und Niederlande, vergleichbare Universitätskliniken, europäische Studienpopulation",
+  "title": "Ketogene Diät reduzierte Tagesschläfrigkeit bei Narkolepsie Typ 1 um 0,78 Effektstärke",
+  "sum": "Randomisierte kontrollierte Studie mit 60 Erwachsenen mit Narkolepsie Typ 1, die über 10 Wochen ketogene Diät, Bewegung oder Standardbehandlung erhielten und anhand von Fragebögen zu Tagesschläfrigkeit, Schlafqualität, Müdigkeit und Lebensqualität bewertet wurden.",
+  "result": "Die ketogene Diät reduzierte die Tagesschläfrigkeit mit einer Effektstärke von 0,78 (p < 0,05) und das Gewicht (d = 0,28, p < 0,05). Die physische Lebensqualität verbesserte sich in beiden Interventionsgruppen (ketogene Diät d = 1,08, Bewegung d = 0,75, jeweils p < 0,05). 73 % der Teilnehmer vollendeten die Studie.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43171998",
+  "journal": "Sleep Med",
+  "year": "2026",
+  "author": "Ilgezdi Kaya I et al.",
+  "pubdate": "08.12.2026",
+  "added": "11.12.2026",
+  "doi": "10.1016/j.sleep.2026.109409",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland, Österreich, Schweiz; Daten von universitären Schlafzentren",
+  "title": "Körperlage mindert zentrale Schlafapnoe: 46 % der Patienten zeigen Positionsabhängigkeit",
+  "sum": "Retrospektive Analyse von 565 Patienten mit zentraler Schlafapnoe, die sich einer Polysomnografie an drei Schlafzentren unterzogen; Positionsabhängigkeit wurde als ≥50%ige Reduktion des Apnoe-Hypopnoe-Index von Rückenlage zu Seitenlage definiert.",
+  "result": "46,2 % der CSA-Patienten zeigten Positionsabhängigkeit, unabhängig vom CSA-Subtyp. Die Prävalenz war in allen Gruppen vergleichbar, was darauf hindeutet, dass Körperlage ein wichtiger Modulator zentraler Atemwegsevents darstellt und als ergänzende Behandlungsstrategie untersucht werden sollte.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43166233",
+  "journal": "Sleep Med",
+  "year": "2026",
+  "author": "Pejovic S et al.",
+  "pubdate": "08.12.2026",
+  "added": "10.12.2026",
+  "doi": "10.1016/j.sleep.2026.109416",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "UK-System, aber objektivierte Schlafmessung mit Accelerometer ggü. Polysomnografie übertragbar",
+  "title": "Insomnie mit kurzer Schlafdauer erhöht Hypertonie-Risiko um 20 %",
+  "sum": "Längsschnittstudie mit 4.451 UK-Biobank-Teilnehmern ohne Hypertonie zu Studienbeginn, beobachtet über durchschnittlich 3,17 ± 2,12 Jahre; Schlafverhalten wurde mit Fragebogen erfasst, Schlafdauer mit Accelerometer gemessen.",
+  "result": "Teilnehmer mit Insomnie-Symptomen und objektivem Kurz­schlaf (<7,3 h) entwickelten signifikant häufiger Hypertonie (Hazard Ratio = 1,20, 95%-KI 1,03–1,41) im Vergleich zu normalen Schläfern mit normaler Schlafdauer. Alleinige Insomnie-Symptome oder alleiniger Kurzschlaf zeigten kein erhöhtes Risiko.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43153798",
+  "journal": "Sleep Med",
+  "year": "2026",
+  "author": "Ridgell L et al.",
+  "pubdate": "05.12.2026",
+  "added": "08.12.2026",
+  "doi": "10.1016/j.sleep.2026.109407",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Spanien, aber universelle Mechanismus-Plausibilität für deutschsprachige Jugendliche",
+  "title": "Jedes übersprungene Hauptmahl erhöht Schlafprobleme bei Jugendlichen um 15 %",
+  "sum": "Querschnittstudie mit 826 spanischen Adoleszenten (Median 14 Jahre) zur Assoziation zwischen Mahlzeitenausfällen (definiert als nie oder 1–2 Tage pro Woche) und Schlafproblemen, gemessen mit dem BEARS-Fragebogen.",
+  "result": "Jedes zusätzlich übersprungene Hauptmahl war mit erhöhtem Auftreten von Schlafproblemen assoziiert (Prävalenzratio = 1,15, 95%-KI 1,07–1,23). Dinner- und Frühstücksausfälle zeigten die stärksten Effekte (IRR 1,72 bzw. 1,39, beide p < 0,01). 20 % der Adoleszenten führten regelmäßig Mahlzeiten aus.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43103371",
+  "journal": "Sleep Med",
+  "year": "2026",
+  "author": "Mayén AL et al.",
+  "pubdate": "21.11.2026",
+  "added": "27.11.2026",
+  "doi": "10.1016/j.sleep.2026.109369",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Frankreich, aber Mechanismus der Schlaf-Angst-Vermittlung kulturübergreifend relevant",
+  "title": "Schlafstörungen vermitteln 19–27 % der Assoziation zwischen Partnerkonfikten und Angststörungen",
+  "sum": "Querschnitts-Mediationsanalyse mit 50.412 französischen Teilnehmern aus der EpiCoV-Kohorte (Juni–August 2021); Partnerstreitigkeiten, Schlafstörungen und psychische Belastung (Angst, Depression) wurden mit Fragebogen erfasst.",
+  "result": "Erhöhte Partnerstreitigkeiten waren mit moderater bis schwerer Angst assoziiert (Prävalenzratio Frauen 3,84, Männer 5,17). Schlafstörungen erklärten 19 % dieser Assoziation bei Frauen und 27 % bei Männern, was auf einen teilweisen Mediationseffekt hindeutet.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
   "pmid": "43127337",
   "journal": "BMC Gastroenterol",
   "year": "2026",

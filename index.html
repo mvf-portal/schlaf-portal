@@ -2416,78 +2416,68 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "29. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "30. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"BMC Gastroenterol", year:"2026", pmid:"43127337",
-    author:"Bark P et al.", pubdate:"03.12.2026",
-    added:"02.12.2026", doi:"10.1186/s12876-026-05640-5",
+    journal:"Sleep Med", year:"2026", pmid:"43227496",
+    author:"Tepel F et al.", pubdate:"19.12.2026",
+    added:"22.12.2026", doi:"10.1016/j.sleep.2026.109451",
+    pubtype:["Journal Article", "Randomized Controlled Trial"], errata:[],
+    title:"Ketogene Diät reduzierte Tagesschläfrigkeit bei Narkolepsie Typ 1 um 0,78 Effektstärke",
+    sum:"Randomisierte kontrollierte Studie mit 60 Erwachsenen mit Narkolepsie Typ 1, die über 10 Wochen ketogene Diät, Bewegung oder Standardbehandlung erhielten und anhand von Fragebögen zu Tagesschläfrigkeit, Schlafqualität, Müdigkeit und Lebensqualität bewertet wurden.",
+    result:"Die ketogene Diät reduzierte die Tagesschläfrigkeit mit einer Effektstärke von 0,78 (p &lt; 0,05) und das Gewicht (d = 0,28, p &lt; 0,05). Die physische Lebensqualität verbesserte sich in beiden Interventionsgruppen (ketogene Diät d = 1,08, Bewegung d = 0,75, jeweils p &lt; 0,05). 73 % der Teilnehmer vollendeten die Studie.",
+    transfer:"Deutschland und Niederlande, vergleichbare Universitätskliniken, europäische Studienpopulation"
+  },
+  {
+    journal:"Sleep Med", year:"2026", pmid:"43171998",
+    author:"Ilgezdi Kaya I et al.", pubdate:"08.12.2026",
+    added:"11.12.2026", doi:"10.1016/j.sleep.2026.109409",
     pubtype:["Journal Article"], errata:[],
-    title:"Schlafqualität und Lebensqualität bei Leberkrebs: Fatigue sinkt, Überleben bleibt unabhängig",
-    sum:"Prospektive Kohortenstudie mit 29 HCC-Patienten (26 mit Fragebogendaten, 23 mit ≥2 Erhebungen) unter TACE-Therapie; Messung mit Pittsburgh Sleep Quality Index und Chronic Liver Disease Questionnaire zu Baseline, bei zweiter TACE und am Ende.",
-    result:"Median baseline PSQI 6,5 (IQR 3,5–9,0); 61,5 % hatten schlechte Schlafqualität (PSQI &gt; 5). CLDQ-Gesamtscore änderte sich zwischen Baseline und Ende nicht signifikant (p = 0,176), aber lineares gemischtes Modell zeigte leichten Rückgang (p = 0,015). Fatigue-Subskala nominell signifikant (p = 0,007), nicht nach Mehrfach-Testkorrektur (p = 0,057). CLDQ korrelierte mit Leberfunktion (Child-Pugh: ρ = –0,668, p &lt; 0,001), PSQI nicht. Schlafqualität und Lebensqualität stark invers korreliert (ρ = –0,806, p &lt; 0,001). Median OS 15,7 Monate. ALBI-Score war in multivariater Analyse unabhängig mit OS assoziiert (HR 10,52; 95%-KI 3,40–32,60; p &lt; 0,001), PSQI nicht.",
-    transfer:"Deutschland (Mainz/Lübeck), deutsches Universitätsklinik-System"
+    title:"Körperlage mindert zentrale Schlafapnoe: 46 % der Patienten zeigen Positionsabhängigkeit",
+    sum:"Retrospektive Analyse von 565 Patienten mit zentraler Schlafapnoe, die sich einer Polysomnografie an drei Schlafzentren unterzogen; Positionsabhängigkeit wurde als ≥50%ige Reduktion des Apnoe-Hypopnoe-Index von Rückenlage zu Seitenlage definiert.",
+    result:"46,2 % der CSA-Patienten zeigten Positionsabhängigkeit, unabhängig vom CSA-Subtyp. Die Prävalenz war in allen Gruppen vergleichbar, was darauf hindeutet, dass Körperlage ein wichtiger Modulator zentraler Atemwegsevents darstellt und als ergänzende Behandlungsstrategie untersucht werden sollte.",
+    transfer:"Deutschland, Österreich, Schweiz; Daten von universitären Schlafzentren"
   },
   {
-    journal:"Z Evid Fortbild Qual Gesundhwes", year:"2026", pmid:"42998972",
-    author:"Schlesiger PB et al.", pubdate:"07.11.2026",
-    added:"07.11.2026", doi:"10.1016/j.zefq.2026.08.010",
-    pubtype:["English Abstract", "Journal Article"], errata:[],
-    title:"Telemedizinische Versorgung der Schlafapnoe: Barrieren und Erfolgsfaktoren in Deutschland",
-    sum:"Qualitative Prozessevaluation der Implementierung eines telemedizingestützten Versorgungsmodells (Telemedical Board, Cloud-Plattform) für OSA-Patienten in Deutschland mit standardisierter Versorgung und innovativem Pfad (Heimtherapiestart mit telemedizinischem Follow-up).",
-    result:"Hauptbarrieren lagen auf institutioneller und Makroebene: Personalmangel, zusätzliche Arbeitsbelastung und inadäquate Vergütung. Technische Infrastruktur, klare Verantwortungsketten und rechtssichere Rahmenbedingungen hatten unterstützende Wirkung. Patienten profitierten von Telemedizin; Akzeptanz war hoch. Entwicklungspotenziale für nachhaltige Integration in Routineversorgung identifiziert.",
-    transfer:"Deutsche Daten, Implementierungsbarrieren gelten für deutsches System mit Kassenverträgen"
-  },
-  {
-    journal:"Front Public Health", year:"2026", pmid:"43095104",
-    author:"Kanizsai PL et al.", pubdate:"06.11.2026",
-    added:"26.11.2026", doi:"10.3389/fpubh.2026.2017111",
-    pubtype:["Journal Article", "Validation Study"], errata:[],
-    title:"Schlaghygiene und Schichtarbeit: Schlafqualität bei Pflegekräften und Ärzten verschlechtert sich messbar",
-    sum:"Validierung der ungarischen Version des Sleep Hygiene Index an 470 Gesundheitsprofessionals (Pflegekräfte, Ärzte) mit Psychometrie, chronotypologischer Einordnung (Morgentyp–Abendtyp) und Analyse von Schlafqualität, Stress und Schichtarbeit.",
-    result:"Cronbachs Alpha 0,727; Intraklassen-Korrelation 0,85 (exzellent). Chronotyp war stärkster unabhängiger Prädiktor (ηp² = 0,090, p &lt; 0,001); Morgentypen zeigten bessere Schlafhygiene. Schichtarbeiter berichteten signifikant schlechtere Schlafhygiene (p &lt; 0,001) und höhere Insomnie-Schweregrad (p = 0,016). Mediation: Morningness-Eveningness wirkte auf Insomnie via Schlafhygiene-Verhalten.",
-    transfer:"Ungarn, europäisches Gesundheitssystem, vergleichbare Schichtarbeit-Probleme"
-  },
-  {
-    journal:"Medicina (Kaunas)", year:"2026", pmid:"43091559",
-    author:"Nota A et al.", pubdate:"06.11.2026",
-    added:"26.11.2026", doi:"10.3390/medicina62112162",
-    pubtype:["Journal Article", "Observational Study"], errata:[],
-    title:"Schlafstörungen und Kiefergelenksprobleme treten gehäuft zusammen auf",
-    sum:"Querschnittstudie mit 100 Patienten (diagnostizierte Schlafstörungen: 39w/61m, Alter 58,6±18,7 Jahre) zur Prävalenz von Temporomandibular Disorders (TMD) basierend auf validierten diagnostischen Kriterien (DC/TMD) mit Psychometrie und Oralverhaltens-Checkliste.",
-    result:"TMD-Zeichen oder Symptome bei 38 % der Schlafstörungspatienten. Häufigste Symptome: TMJ und/oder Gesichtsschmerz (57,89 %), kopfschmerzartige Symptome (50 %), Gelenkgeräusche (68,42 %). Patienten mit Schlafstörung und mindestens einem TMD-Symptom zeigten signifikant höhere parafunktionelle Gewohnheiten und chronische Schmerzintensität (p &lt; 0,05). Häufigste Schlafstörungen: Insomnie, obstruktive Schlafapnoe, Restless Legs Syndrome.",
-    transfer:"Italien, mediterraner Raum, aber Symptom-Prävalenz international vergleichbar"
-  },
-  {
-    journal:"Alzheimers Dement", year:"2026", pmid:"43001328",
-    author:"Näsholm MS et al.", pubdate:"Nov. 2026",
-    added:"09.11.2026", doi:"10.1002/alz.71977",
-    pubtype:["Journal Article", "Twin Study"], errata:[],
-    title:"Genetische Veranlagung zu Tagesmüdigkeit erhöht Demenzrisiko unabhängig vom tatsächlichen Schlafverhalten",
-    sum:"Prospektive Zwillingsstudie (Swedish Twin Registry 1998–2002, n = 13.087 bei Baseline, n = 16.164 genotypisiert) mit polygenen Scores für Schlafmerkmale und nationales Register-Follow-up auf Demenzdiagnose über 13–16 Jahre.",
-    result:"Längere Schlafdauer assoziiert mit niedrigerem Demenzrisiko (HR 0,93; 95%-KI: 0,86–1,00; p = 0,04), in within-pair-Analyse abgeschwächt. Polygener Score für Tagesmüdigkeit unabhängig assoziiert mit erhöhtem Demenzrisiko (HR 1,12; 95%-KI: 1,01–1,23; p = 0,03) über 16 Jahre, persistent nach Adjustierung für phänotypische Tagesmüdigkeit (HR 1,17; 95%-KI: 1,03–1,33; p = 0,02). Keine Interaktion.",
-    transfer:"Schweden, europäisches Registersystem, genetische Mechanismen universell"
-  },
-  {
-    journal:"Clin Neurophysiol", year:"2026", pmid:"43002879",
-    author:"Ricci L et al.", pubdate:"26.10.2026",
-    added:"09.11.2026", doi:"10.1016/j.clinph.2026.2112439",
+    journal:"Sleep Med", year:"2026", pmid:"43166233",
+    author:"Pejovic S et al.", pubdate:"08.12.2026",
+    added:"10.12.2026", doi:"10.1016/j.sleep.2026.109416",
     pubtype:["Journal Article"], errata:[],
-    title:"Automatisierte Analyse von Hirnaktivität im Schlaf lokalisiert Anfallsursprung bei therapieresistenter Epilepsie",
-    sum:"Prospektive Studie mit automatisierter Detektion von Anfallspotenzialen mittels klinischer Software (Persyst P15a) über 48–72 Stunden intrakranialer EEG-Aufzeichnungen bei 27 Patienten (17 aus Datenbank, 10 pädiatrisch), um die Genauigkeit der Localisation des Anfallsursprungs über verschiedene Schlaf-Wach-Zustände zu bewerten.",
-    result:"Anfallspotenziale waren in Anfallsursprung-Kanälen in allen Schlaf-Wach-Zuständen signifikant höher als in Nicht-Anfallsursprung-Kanälen (beide Kohorten, p &lt; 0,05). N2-Schlaf zeigte höchsten AUROC zur Anfallslokalisierung (0,69 EPILEPSIAE; 0,77 Alberta). Unterschiede zwischen Zuständen waren nicht statistisch signifikant. Vorhandensein klinischer Anfälle während Aufzeichnung beeinflusste Performance nicht signifikant.",
-    transfer:"Internationale Daten, aber Methode mit FDA-gelisteter Software übertragbar"
+    title:"Insomnie mit kurzer Schlafdauer erhöht Hypertonie-Risiko um 20 %",
+    sum:"Längsschnittstudie mit 4.451 UK-Biobank-Teilnehmern ohne Hypertonie zu Studienbeginn, beobachtet über durchschnittlich 3,17 ± 2,12 Jahre; Schlafverhalten wurde mit Fragebogen erfasst, Schlafdauer mit Accelerometer gemessen.",
+    result:"Teilnehmer mit Insomnie-Symptomen und objektivem Kurz­schlaf (&lt;7,3 h) entwickelten signifikant häufiger Hypertonie (Hazard Ratio = 1,20, 95%-KI 1,03–1,41) im Vergleich zu normalen Schläfern mit normaler Schlafdauer. Alleinige Insomnie-Symptome oder alleiniger Kurzschlaf zeigten kein erhöhtes Risiko.",
+    transfer:"UK-System, aber objektivierte Schlafmessung mit Accelerometer ggü. Polysomnografie übertragbar"
   },
   {
-    journal:"Orthod Fr", year:"2026", pmid:"43036988",
-    author:"Cohen-Levy J et al.", pubdate:"21.07.2026",
-    added:"16.11.2026", doi:"10.1684/orthodfr.2026.228",
-    pubtype:["English Abstract", "Journal Article"], errata:[],
-    title:"Zahnärztliche und logopädische Mitbehandlung der kindlichen Schlafapnoe: Praxiswirklichkeit in Frankreich",
-    sum:"Online-Befragung von 135 französischen Fachleuten (Kieferorthopäden, Physiotherapeuten, Logopäden) zur Wahrnehmung und Praxis der orofazialen Myofunktionalen Therapie bei pädiatrischer Schlafapnoe.",
-    result:"Am häufigsten wurden orofaziale Hypotonie (91 %) und linguale motorische Unreife (88 %) berichtet. Interprofessionelle Unterschiede in der Bewertung von Propriozeption, zerviko-cephaler Haltung, verkürzter Oberlippenrolle und relativer Makroglossie. Hauptbarrieren: begrenzte Spezialistenzugänge (100 %), mangelnde Schulung, unzureichende interdisziplinäre Zusammenarbeit, geringe Anerkennung des Ansatzes. Übergewicht wurde allgemein unterschätzt.",
-    transfer:"Frankreich, vergleichbar deutsches Versorgungssystem mit Multidisziplinarität"
+    journal:"Sleep Med", year:"2026", pmid:"43153798",
+    author:"Ridgell L et al.", pubdate:"05.12.2026",
+    added:"08.12.2026", doi:"10.1016/j.sleep.2026.109407",
+    pubtype:["Journal Article"], errata:[],
+    title:"Jedes übersprungene Hauptmahl erhöht Schlafprobleme bei Jugendlichen um 15 %",
+    sum:"Querschnittstudie mit 826 spanischen Adoleszenten (Median 14 Jahre) zur Assoziation zwischen Mahlzeitenausfällen (definiert als nie oder 1–2 Tage pro Woche) und Schlafproblemen, gemessen mit dem BEARS-Fragebogen.",
+    result:"Jedes zusätzlich übersprungene Hauptmahl war mit erhöhtem Auftreten von Schlafproblemen assoziiert (Prävalenzratio = 1,15, 95%-KI 1,07–1,23). Dinner- und Frühstücksausfälle zeigten die stärksten Effekte (IRR 1,72 bzw. 1,39, beide p &lt; 0,01). 20 % der Adoleszenten führten regelmäßig Mahlzeiten aus.",
+    transfer:"Spanien, aber universelle Mechanismus-Plausibilität für deutschsprachige Jugendliche"
+  },
+  {
+    journal:"Sleep Med", year:"2026", pmid:"43103371",
+    author:"Mayén AL et al.", pubdate:"21.11.2026",
+    added:"27.11.2026", doi:"10.1016/j.sleep.2026.109369",
+    pubtype:["Journal Article"], errata:[],
+    title:"Schlafstörungen vermitteln 19–27 % der Assoziation zwischen Partnerkonfikten und Angststörungen",
+    sum:"Querschnitts-Mediationsanalyse mit 50.412 französischen Teilnehmern aus der EpiCoV-Kohorte (Juni–August 2021); Partnerstreitigkeiten, Schlafstörungen und psychische Belastung (Angst, Depression) wurden mit Fragebogen erfasst.",
+    result:"Erhöhte Partnerstreitigkeiten waren mit moderater bis schwerer Angst assoziiert (Prävalenzratio Frauen 3,84, Männer 5,17). Schlafstörungen erklärten 19 % dieser Assoziation bei Frauen und 27 % bei Männern, was auf einen teilweisen Mediationseffekt hindeutet.",
+    transfer:"Frankreich, aber Mechanismus der Schlaf-Angst-Vermittlung kulturübergreifend relevant"
+  },
+  {
+    journal:"Front Neurol", year:"2026", pmid:"43251944",
+    author:"Qi J et al.", pubdate:"19.11.2026",
+    added:"29.12.2026", doi:"10.3389/fneur.2026.2004636",
+    pubtype:["Journal Article"], errata:[],
+    title:"Schlechte Schlafqualität prognostiziert häufigere Migräne-Attacken über 12 Monate",
+    sum:"Retrospektive Kohortenstudie mit 260 Patienten mit Vestibularis-Migräne (beobachtet 2023–2025); Pittsburgh Sleep Quality Index und Immuninflammationsindex wurden zu Studienbeginn erfasst, Attackenfrequenz über 12 Monate aus Krankenakten rekonstruiert.",
+    result:"Schlechtere Schlafqualität war mit ≥48 Attacken/Jahr assoziiert (Odds Ratio 1,25 pro PSQI-Punkt, 95%-KI 1,09–1,42, p = 0,001) auch nach Anpassung für frühere Attackenlast. Das Modell erreichte bei temporaler Validierung eine AUC von 0,83 (0,74–0,90). Der Inflammationsindex trug minimal bei.",
+    transfer:"China, aber PSQI-basierte Prognose und Schlaf-Migräne-Verbindung international generalisierbar"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2512,7 +2502,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "29.12.2026";
+const NEWS_STAND = "30.12.2026";
 const NEWS = [
   {titel:"Fast die Hälfte der Schulkinder hat Schlafprobleme: DAK-Präventionsradar", datum:"2026-09-14", url:"https://www.monitor-versorgungsforschung.de/news/fast-die-haelfte-der-schulkinder-hat-schlafprobleme-dak-praeventionsradar/"},
   {titel:"Neue Daten belegen medizinischen und gesundheitsökonomischen  Nutzen von digitaler Schlafapnoe-Früherkennung", datum:"2026-02-24", url:"https://www.monitor-versorgungsforschung.de/news/neue-daten-belegen-medizinischen-und-gesundheitsoekonomischen-nutzen-von-digitaler-schlafapnoe-frueherkennung/"},
