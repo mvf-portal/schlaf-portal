@@ -1,5 +1,116 @@
 [
  {
+  "pmid": "43247917",
+  "journal": "Front Neurol",
+  "year": "2026",
+  "author": "Chang H et al.",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fneur.2026.1950100",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, aber kraniofaziale Parameter universell messbar, unabhängig von Versorgungssystem",
+  "title": "KI-Modell aus Schädelform erkennt pädiatrische OSA mit AUC 0,94",
+  "sum": "Retrospektive Analyse von 815 Kindern (456 mit OSA, 359 ohne) anhand lateraler Schädelröntgen; Konstruktion von Machine-Learning- und Deep-Learning-Modellen mit neun unabhängigen Risikofaktoren (Alter, BMI, Mundatmung, Mandelgröße, kraniofaziale Messungen).",
+  "result": "LightGBM erreichte AUC 0,941, Genauigkeit 0,878, Sensitivität 0,867, Spezifität 0,892, F1 0,877. XGBoost erzielte AUC 0,938, Genauigkeit 0,902. BMI hatte den größten Einfluss, gefolgt von Maxilla- und Mandibular-Positionen. Kraniofaziale Features, besonders Kiefer-Positionen, sind zur OSA-Diagnose bei Kindern wichtig.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43205111",
+  "journal": "Sleep Med",
+  "year": "2026",
+  "author": "Di Donato M et al.",
+  "pubdate": "16.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1016/j.sleep.2026.109446",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Schweiz, Universitätsspital; europäischer Standard der PSG-Auswertung",
+  "title": "Automatische REM-Schlaf-Analyse unterscheidet Parkinson von PSP mittels Arm-Elektromyografie",
+  "sum": "Retrospektive Analyse von 65 Patienten (44 mit Parkinson-Krankheit, 21 mit progressiver supranukleärer Lähmung), die sich einer Polysomnografie unterzogen; automatisierte Quantifizierung von REM-Schlaf ohne Atonie mittels Elektromyografie von Kinn, Armen und Beinen.",
+  "result": "Patienten mit Parkinson-Krankheit zeigten signifikant höhere tonische (10,1% vs. 1,2%) und phasische (38,3% vs. 21,4%) Arm-RWA als PSP-Patienten. Tonische Arm-RWA zeigte gute Diskriminierung (AUC 0,836; phasisch AUC 0,806; beide p-FDR<0,001). Die Unterscheidung bestand auch nach Anpassung an Krankheitsdauer. Die Arm-RWA könnte als Biomarker zur Früherkennung bei diagnostischer Unsicherheit dienen.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43192421",
+  "journal": "J Craniomaxillofac Surg",
+  "year": "2026",
+  "author": "Ebker T et al.",
+  "pubdate": "15.12.2026",
+  "added": "15.12.2026",
+  "doi": "10.1016/j.jcms.2026.109983",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland/Europa, akademisches Zentrum Berlin mit anerkanntem Verfahren",
+  "title": "Virtuell geplante Kieferchirurgie bei OSA: AHI sinkt um 71 Prozent",
+  "sum": "Retrospektive Auswertung von 30 Patienten (Durchschnittsalter 49,4 Jahre) mit moderater bis schwerer OSA, die mittels virtueller chirurgischer Planung und maßgeschneiderten Führungshilfen und Titanimplantaten eine maxillomandibuläre Rotationsvorverlagerung erhielten; präoperativ und postoperativ wurde der Apnoe-Hypopnoe-Index gemessen.",
+  "result": "Der AHI sank von 45,93±22,47 auf 13,22±11,86 (p<0,01), eine Reduktion von 71,2%. Die maximale Abweichung bei der Übertragung der Planung lag sagittal bei durchschnittlich 2,16 mm. Die ästhetische Verbesserung (FAI-Score) stieg um 7,21 Punkte (p=0,03). Das Verfahren ermöglichte eine präzise Umsetzung der virtuellen Planung ohne Bite-Wafer.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43184779",
+  "journal": "Eur J Pediatr",
+  "year": "2026",
+  "author": "Luijten MAJ et al.",
+  "pubdate": "14.12.2026",
+  "added": "14.12.2026",
+  "doi": "10.1007/s00431-026-07724-6",
+  "pubtype": [
+   "Journal Article",
+   "Validation Study"
+  ],
+  "errata": [],
+  "transfer": "Niederlande, europäischer Sozialversicherungsstandard",
+  "title": "PROMIS-Schlafstörungsskala für Kleinkinder: Angst und Reizbarkeit validiert",
+  "sum": "Validierungsstudie der niederländisch-flämischen Versionen des PROMIS Early Childhood Parent-Report v1.0 für Kleinkinder (1–5 Jahre) mit Daten von 1972–2265 Eltern aus der Allgemeinbevölkerung; strukturelle Validität mittels Graded-Response-Modellen geprüft.",
+  "result": "Die Anger/Irritability- und Anxiety-Item-Banken erfüllten alle GRM-Anforderungen und zeigten adequate Modellpassung. Die Sleep-Disturbance-Item-Bank war ausreichend unidimensional (bifactor ωh=0,81, ECV=0,67), vier Items zeigten jedoch Misfit. Alle Item-Banken displayed adequate Zuverlässigkeit außer Depressive Symptoms. Anger/Irritability und Anxiety werden für Kleinkinder empfohlen; Schlafstörungen erfordern Validierungen zu Dimensionalität und kulturellen Unterschieden.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43160150",
+  "journal": "Sleep Med",
+  "year": "2026",
+  "author": "Mogavero MP et al.",
+  "pubdate": "08.12.2026",
+  "added": "09.12.2026",
+  "doi": "10.1016/j.sleep.2026.109417",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Italien, vier Schlaflabore, europäische polysomnografische Standards",
+  "title": "Verkürztes REM-Schlaf bei Erwachsenen ohne RBD: reduzierte REM-Menge das Kernmerkmal",
+  "sum": "Analyse von Baselinedaten aus der multizentrischen italienischen DREAMER-Kohorte: 538 Erwachsene mit Polysomnografie, davon 80 (14,9%) mit reduziertem REM Atonia Index (<0,85) ohne klinisch manifeste RBD; Vergleich klinischer und polysomnografischer Parameter.",
+  "result": "Die reduzierte REM-Atonie korrelierte am stärksten mit verminderter REM-Schlafdauer: Patienten mit RAI<0,85 hatten kürzere REM-Dauer (63,3 vs. 76,0 Minuten; p=0,0012) und niedrigere REM-Prozentanteile (16,3% vs. 19,2%; p=0,0015). Nach Anpassung blieb RAI<0,85 mit 6,52 Minuten weniger REM-Schlaf assoziiert (95% KI -12,89 bis -0,15; p=0,045). Höherer BMI war auch mit reduzierter RAI assoziiert; klinische Profile zeigten keine robusten Unterschiede.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43067618",
+  "journal": "Nat Commun",
+  "year": "2026",
+  "author": "Niediek J et al.",
+  "pubdate": "22.11.2026",
+  "added": "21.11.2026",
+  "doi": "10.1038/s41467-026-79544-z",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "errata": [],
+  "transfer": "Deutschland (Bonn) und Schweiz; grundlagenforschungsnahes klinisches Setting",
+  "title": "Menschliche Konzept-Neuronen reaktivieren sich im Schlaf, nicht in Ereignisabfolge",
+  "sum": "Direktes Einzelzell-Recording von 1415 Neuronen in Temporallappen von Neurochirurgie-Patienten, die eine Geschichte mit spezifischen Konzepten lernten; Neuronale Aktivität während Slow-Wave-Sleep wurde nach Lernphase aufgezeichnet.",
+  "result": "Konzept-Neuronen wurden während Sharp-Wave-Ripples mit zeitlichen Verzögerungen reaktiviert, die für synaptische Modulation geeignet sind. Die zeitliche Reihenfolge der Reaktivierung spiegelte jedoch nicht die Abfolge der Konzepte in der gelernten Geschichte wider. Im Gegensatz zu Nage-Platz-Zellen kodieren menschliche Konzept-Neuronen strukturelle Inhalte unabhängig von Ereignissequenzen.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
   "pmid": "43251944",
   "journal": "Front Neurol",
   "year": "2026",

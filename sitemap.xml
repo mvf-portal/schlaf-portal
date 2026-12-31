@@ -1,12 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- erzeugt von hub-scripts/studienseiten.py -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://schlaf.m-vf.de/</loc><lastmod>2026-12-30</lastmod></url>
-<url><loc>https://schlaf.m-vf.de/studie/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://schlaf.m-vf.de/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://schlaf.m-vf.de/studie/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://schlaf.m-vf.de/neue-studien.html</loc></url>
 <url><loc>https://schlaf.m-vf.de/newsletter.html</loc></url>
 <url><loc>https://schlaf.m-vf.de/studienfinder.html</loc></url>
 <url><loc>https://schlaf.m-vf.de/themen-quellen.html</loc></url>
+<url><loc>https://schlaf.m-vf.de/studie/43247917/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://schlaf.m-vf.de/studie/43205111/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://schlaf.m-vf.de/studie/43192421/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://schlaf.m-vf.de/studie/43184779/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://schlaf.m-vf.de/studie/43160150/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://schlaf.m-vf.de/studie/43067618/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://schlaf.m-vf.de/studie/43251944/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://schlaf.m-vf.de/studie/43227496/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://schlaf.m-vf.de/studie/43171998/</loc><lastmod>2026-12-30</lastmod></url>
