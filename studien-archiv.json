@@ -1,5 +1,117 @@
 [
  {
+  "pmid": "43255770",
+  "journal": "J Athl Train",
+  "year": "2026",
+  "author": "Giffen SF et al.",
+  "pubdate": "22.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.4085/1062-6050-0685.25",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, Sportklinik, Befunde zu Schlafverlauf nach Kopfverletzung allgemein übertragbar",
+  "title": "Schlafstörungen nach Gehirnerschütterung persistieren über Genesungsphase hinaus",
+  "sum": "Longitudinale Studie mit 74 Patienten (15,4±1,6 Jahre), die an drei Zeitpunkten mit Pittsburgh Sleep Quality Index bewertet wurden: <21 Tage post-Verletzung, nach Symptomauflösung und 8 Wochen später.",
+  "result": "Höhere initiale Symptomsschwere assoziiert mit erhöhten Odds für schlechte Schlafqualität (95%-KI 1,03–1,14). Schlechte Schlafqualität bei Besuch 1 war Prädiktor für Visit 2 (95%-KI 1,67–21,6) und Visit 3 (95%-KI 1,24–57,1). Schlafstörungen erholten sich langsamer als andere Symptome.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43253005",
+  "journal": "Pharmacoepidemiol Drug Saf",
+  "year": "2027",
+  "author": "Go C et al.",
+  "pubdate": "Jan. 2027",
+  "added": "29.12.2026",
+  "doi": "10.1002/pds.70579",
+  "pubtype": [
+   "Journal Article",
+   "Network Meta-Analysis",
+   "Systematic Review",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Internationale Evidenz, direkt auf deutsche Schizophrenie-Behandlung übertragbar, große Metaanalyse",
+  "title": "Behandlungsinduzierte Insomnie unter Antipsychotika bei Schizophrenie variiert nach Krankheitsstadium",
+  "sum": "Bayessche Netzwerk-Metaanalyse von 65 RCTs mit 25.640 Patienten, systematische Recherche in EMBASE, MEDLINE und SCOPUS bis Juli 2023 zur Prävalenz behandlungsinduzierter Insomnie bei verschiedenen Antipsychotika.",
+  "result": "Ziprasidon zeigte höchstes Insomnierisco (OR 1,70, 95%-KrI 1,34–2,18), Clozapin niedrigstes (OR 0,23, 0,06–0,67). Bei chronifizierter Schizophrenie: Aripiprazol (OR 1,65), Haloperidol (OR 1,68), Risperidon (OR 1,65) und Ziprasidon (OR 2,34) erhöht vs. Olanzapin. Bei akuter Exazerbation keine klaren Unterschiede.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43244303",
+  "journal": "Int J Geriatr Psychiatry",
+  "year": "2026",
+  "author": "Wang N et al.",
+  "pubdate": "Dez. 2026",
+  "added": "28.12.2026",
+  "doi": "10.1002/gps.70274",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, vergleichbare Gesundheitssystemfragen; Befunde zu Schlaf-Aktivität-Depressions-Nexus grundlegend übertragbar",
+  "title": "Schlafstörung und Bewegungsmangel erhöhen Depressionssymptome additiv bei älteren Hypertonikern",
+  "sum": "Querschnittsstudie mit 1.599 hypertensiven Patienten ≥60 Jahren in chinesischen Hospitäler (Januar 2024 bis Juni 2025); multivariable logistische Regression mit Test auf multiplikative und additive Interaktion.",
+  "result": "Schlafstörung allein (OR 3,521, 95%-KI 2,774–4,469) und Inaktivität allein (OR 2,287, 1,619–3,229) unabhängig mit Depressivität assoziiert. Kombination beider (OR 9,602, 5,482–16,819) mit synergischem Effekt: RERI 3,382 (0,572–6,192), S 1,648 (1,072–2,534).",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43166595",
+  "journal": "Metabolism",
+  "year": "2026",
+  "author": "Ke J et al.",
+  "pubdate": "10.12.2026",
+  "added": "10.12.2026",
+  "doi": "10.1016/j.metabol.2026.156865",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "UK-Biobank, vergleichbar mit deutschem Versicherungssystem, große Fallzahl mit externem Validierungscohort",
+  "title": "Schlafbezogene Metabolom-Signatur verbessert Typ-2-Diabetes-Risiko-Vorhersage",
+  "sum": "Prospektive UK-Biobank-Studie mit 170.281 Teilnehmern in Trainingsset und 135.168 in unabhängigem Validierungsset; Identifikation schlafbezogener Metabolite und Entwicklung einer 8-Metabolit-Signatur zur Diabetesprognose.",
+  "result": "Acht-Metabolit-Signatur erhöhte C-Index für Typ-2-Diabetes von 0,779 (95%-KI 0,772–0,786) auf 0,826 (0,820–0,832); mit polygenetischem Score kombiniert auf 0,839 (0,833–0,845). Jede SD höhere Signatur assoziiert mit Diabetes (HR 1,78), Hypertonie (1,11), Kardiovaskulärer Erkrankung (1,04), CKD (1,11) und Gesamtsterblichkeit (1,08).",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "42936300",
+  "journal": "Front Endocrinol (Lausanne)",
+  "year": "2026",
+  "author": "Pirchio R et al.",
+  "pubdate": "12.10.2026",
+  "added": "27.10.2026",
+  "doi": "10.3389/fendo.2026.1928818",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Italien, direkt vergleichbar mit deutschem System, kleine Fallzahl aber informativ für Screening-Strategie",
+  "title": "Diagnostische Verzögerung und Krankheitsschwere vorhersagend für Schlafapnoe bei Akromegalie",
+  "sum": "Prospektive Einzelzentrumstudie an 36 Akromegalie-Patienten, die eine Polygrafie durchlaufen hatten.",
+  "result": "Schlafapnoe lag bei 47,2 % vor, überwiegend leicht. Diagnostische Verzögerung war der beste unabhängige Prädiktor für AHI (p=0,04) und ODI (p=0,04), vor BMI. Unkontrollierte Akromegalie war mit höheren Apnoe- und obstruktiven Apnoe-Zahlen assoziiert (p=0,02 und p=0,04). STOP-Bang-Score war signifikant erhöht (p=0,001), nicht aber Epworth-Score.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "42935025",
+  "journal": "Neuropsychopharmacol Rep",
+  "year": "2026",
+  "author": "Koye A et al.",
+  "pubdate": "Dez. 2026",
+  "added": "27.10.2026",
+  "doi": "10.1002/npr2.70180",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "UK-NHS-System, unterschiedliche Regulation; regulatorischer Status von Cannabinoiden in Deutschland einschränkend",
+  "title": "Cannabis-Präparate verbesserten selbstbewertete Schlafqualität über 24 Monate in UK-Registry",
+  "sum": "Prospektive Kohortenstudie aus UK-Arzneimittel-Cannabis-Register mit 211 Patienten mit Insomnie unter Cannabis-Präparaten, Nachverfolgung bis 24 Monate mit Single-Item Sleep Quality Scale (SQS) als primärem Endpunkt.",
+  "result": "SQS verbesserte sich von 2,46±2,10 auf 5,14±2,75 nach 24 Monaten (mittlere Differenz +2,68; 95%-KI 2,23–3,14; p<0,001). Baseline SQS 0 (OR 15,49) und 1–3 (OR 4,90) mit klinisch bedeutsamen Verbesserungen assoziiert. Getrocknete Blüten (OR 4,99) mit größerer Verbesserung. 8,06 % berichteten Nebenwirkungen.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
   "pmid": "43262536",
   "journal": "PLoS One",
   "year": "2026",
